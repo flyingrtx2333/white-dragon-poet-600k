@@ -1,0 +1,65 @@
+{
+  "parameters": 600000,
+  "seed": 133,
+  "steps": 850,
+  "train_poems": 1760,
+  "validation_poems": 288,
+  "vocab_size": 769,
+  "observed_tokens": 465,
+  "pytorch": "2.14.1+cu130",
+  "cuda": "13.0",
+  "device": "NVIDIA GeForce RTX 4080 Laptop GPU",
+  "seconds": 9.5,
+  "history": [
+    {
+      "step": 0,
+      "validation_loss": 6.657929825488969
+    },
+    {
+      "step": 100,
+      "train_batch_loss": 0.5380779504776001,
+      "validation_loss": 0.5208529785550903
+    },
+    {
+      "step": 200,
+      "train_batch_loss": 0.16982150077819824,
+      "validation_loss": 0.16407501643046649
+    },
+    {
+      "step": 300,
+      "train_batch_loss": 0.1533290594816208,
+      "validation_loss": 0.14748546132237222
+    },
+    {
+      "step": 400,
+      "train_batch_loss": 0.13762883841991425,
+      "validation_loss": 0.14360895168354174
+    },
+    {
+      "step": 500,
+      "train_batch_loss": 0.1384335160255432,
+      "validation_loss": 0.14206206489614515
+    },
+    {
+      "step": 600,
+      "train_batch_loss": 0.13476702570915222,
+      "validation_loss": 0.13581789393421723
+    },
+    {
+      "step": 700,
+      "train_batch_loss": 0.13521446287631989,
+      "validation_loss": 0.13353320491121465
+    },
+    {
+      "step": 800,
+      "train_batch_loss": 0.13221782445907593,
+      "validation_loss": 0.13298915006434575
+    },
+    {
+      "step": 850,
+      "train_batch_loss": 0.12862373888492584,
+      "validation_loss": 0.13275747645403196
+    }
+  ],
+  "best_step": 850
+}
